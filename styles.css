@@ -17,15 +17,16 @@ body {
 .cards-container {
     display: flex;
     flex-direction: row;
-    gap: 24px;
+    gap: 32
+px;
     flex-wrap: nowrap;
     justify-content: center;
     align-items: flex-start;
 }
 
 .card {
-    background-color: #f2f1ed;
-    border-radius: 12px;
+    background-color: #f2f1eddf;
+    border-radius: 16px;
     padding: 40px 32px;
     width: 320px;
     flex-shrink: 0;
