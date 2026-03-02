@@ -29,6 +29,7 @@ px;
     border-radius: 16px;
     padding: 40px 32px;
     width: 320px;
+    min-height: 360px;
     flex-shrink: 0;
 }
 
